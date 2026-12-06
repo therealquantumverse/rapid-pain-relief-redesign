@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rapid Pain Relief - Shockwave Therapy & Neuromuscular Therapy in LA</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fff;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            background-color: #fff;
+            border-bottom: 1px solid #e5e5e5;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 18px;
+            font-weight: 600;
+            color: #0066cc;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 40px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #0066cc;
+        }
+
+        .cta-button-nav {
+            background-color: #0066cc;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-size: 14px;
+            transition: background-color 0.3s;
+        }
+
+        .cta-button-nav:hover {
+            background-color: #0052a3;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 80px 40px;
+            text-align: center;
+            background: linear-gradient(135deg, #f5f9ff 0%, #fff 100%);
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            color: #1a1a1a;
+            font-weight: 700;
+        }
+
+        .hero .emphasis {
+            font-style: italic;
+            color: #0066cc;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero .cta-primary {
+            background-color: #0066cc;
+            color: white;
+            padding: 15px 35px;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin-right: 15px;
+            transition: background-color 0.3s;
+        }
+
+        .hero .cta-primary:hover {
+            background-color: #0052a3;
+        }
+
+        .hero .cta-secondary {
+            background-color: white;
+            color: #0066cc;
+            padding: 15px 35px;
+            border: 2px solid #0066cc;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s;
+        }
+
+        .hero .cta-secondary:hover {
+            background-color: #f5f9ff;
+        }
+
+        /* Section Container */
+        .section {
+            padding: 80px 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-number {
+            font-size: 36px;
+            font-weight: 700;
+            color: #0066cc;
+            margin-bottom: 10px;
+        }
+
+        .section-title {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 40px;
+            color: #1a1a1a;
+        }
+
+        /* Therapies Grid */
+        .therapies-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+
+        .therapy-card {
+            padding: 40px;
+            background: #f9f9f9;
+            border-radius: 8px;
+            border-left: 4px solid #0066cc;
+        }
+
+        .therapy-card h3 {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: #1a1a1a;
+        }
+
+        .therapy-card p {
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .therapy-benefits {
+            list-style: none;
+        }
+
+        .therapy-benefits li {
+            padding: 8px 0;
+            color: #666;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .therapy-benefits li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #0066cc;
+            font-weight: bold;
+        }
+
+        /* Services Section */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .service-card {
+            padding: 30px;
+            background: #f9f9f9;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .service-card h4 {
+            font-size: 18px;
+            margin-bottom: 15px;
+            color: #1a1a1a;
+        }
+
+        .service-card .price {
+            font-size: 24px;
+            font-weight: 700;
+            color: #0066cc;
+            margin-bottom: 10px;
+        }
+
+        .service-card p {
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* Conditions Section */
+        .conditions-section {
+            background: #f5f9ff;
+        }
+
+        .conditions-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .condition-tag {
+            background: white;
+            padding: 15px 20px;
+            border-radius: 20px;
+            text-align: center;
+            border: 1px solid #e5e5e5;
+            color: #333;
+            font-size: 14px;
+        }
+
+        /* About Section */
+        .about-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-image {
+            background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+            padding: 60px;
+            border-radius: 8px;
+            text-align: center;
+            color: #0066cc;
+            font-size: 80px;
+        }
+
+        .about-content h3 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #1a1a1a;
+        }
+
+        .about-content .emphasis {
+            font-style: italic;
+            color: #0066cc;
+        }
+
+        .about-content p {
+            color: #666;
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+
+        .credentials {
+            margin-top: 30px;
+            padding: 20px;
+            background: #f9f9f9;
+            border-radius: 8px;
+        }
+
+        .credentials h4 {
+            margin-bottom: 10px;
+            color: #1a1a1a;
+        }
+
+        .credentials p {
+            font-size: 14px;
+            color: #666;
+        }
+
+        /* Approach Section */
+        .approach-steps {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+        }
+
+        .step {
+            text-align: center;
+        }
+
+        .step-number {
+            font-size: 48px;
+            font-weight: 700;
+            color: #0066cc;
+            margin-bottom: 20px;
+        }
+
+        .step h4 {
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: #1a1a1a;
+        }
+
+        .step p {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        /* Testimonials Section */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            padding: 30px;
+            background: #f9f9f9;
+            border-radius: 8px;
+            border-top: 4px solid #0066cc;
+        }
+
+        .testimonial-card .stars {
+            color: #ffc107;
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+
+        .testimonial-card p {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 15px;
+            line-height: 1.8;
+        }
+
+        .testimonial-card .author {
+            font-weight: 600;
+            color: #1a1a1a;
+            font-size: 14px;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, #0066cc 0%, #0052a3 100%);
+            color: white;
+            text-align: center;
+            padding: 80px 40px;
+            margin: 60px 0;
+        }
+
+        .cta-section h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .cta-section p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-section .cta-button {
+            background-color: white;
+            color: #0066cc;
+            padding: 15px 35px;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s;
+        }
+
+        .cta-section .cta-button:hover {
+            background-color: #f0f0f0;
+        }
+
+        /* FAQ Section */
+        .faq-item {
+            padding: 20px;
+            border-bottom: 1px solid #e5e5e5;
+            cursor: pointer;
+        }
+
+        .faq-item:last-child {
+            border-bottom: none;
+        }
+
+        .faq-question {
+            font-weight: 600;
+            color: #1a1a1a;
+            font-size: 16px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-answer {
+            color: #666;
+            margin-top: 15px;
+            line-height: 1.8;
+            display: none;
+        }
+
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+
+        .faq-toggle {
+            font-size: 20px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1a1a1a;
+            color: #fff;
+            padding: 40px;
+            text-align: center;
+        }
+
+        footer p {
+            margin-bottom: 10px;
+        }
+
+        footer a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav {
+                padding: 15px 20px;
+            }
+
+            nav ul {
+                gap: 20px;
+                font-size: 12px;
+            }
+
+            .hero {
+                padding: 60px 20px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .section {
+                padding: 60px 20px;
+            }
+
+            .therapies-grid,
+            .services-grid,
+            .conditions-grid,
+            .approach-steps,
+            .testimonials-grid,
+            .about-section {
+                grid-template-columns: 1fr;
+            }
+
+            nav ul {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">Rapid Pain Relief</div>
+        <ul>
+            <li><a href="#therapies">Therapies</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <a href="#contact" class="cta-button-nav">Book Appointment ↗</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Feel better. <span class="emphasis">Get back to living.</span></h1>
+        <p>Personalized pain relief therapy using proven Shockwave and Neuromuscular techniques. Available in Los Angeles and West Hollywood.</p>
+        <div>
+            <a href="#contact" class="cta-primary">Schedule Your Session ↗</a>
+            <a href="tel:+1234567890" class="cta-secondary">Call Now ↗</a>
+        </div>
+    </section>
+
+    <!-- Therapies Section -->
+    <section class="section" id="therapies">
+        <div class="section-number">01</div>
+        <h2 class="section-title">Our Approach to <span class="emphasis">Pain Relief</span></h2>
+
+        <div class="therapies-grid">
+            <div class="therapy-card">
+                <h3>Shockwave Therapy</h3>
+                <p>Non-invasive acoustic treatment that stimulates your body's natural healing response.</p>
+                <ul class="therapy-benefits">
+                    <li>Increases blood flow to affected areas</li>
+                    <li>Promotes collagen formation</li>
+                    <li>Breaks down scar tissue naturally</li>
+                    <li>Reduces inflammation and pain</li>
+                    <li>FDA-approved for effectiveness</li>
+                </ul>
+            </div>
+            <div class="therapy-card">
+                <h3>Neuromuscular Therapy</h3>
+                <p>Hands-on manual therapy targeting the root cause of muscular pain and tension.</p>
+                <ul class="therapy-benefits">
+                    <li>Releases trigger points</li>
+                    <li>Restores muscular balance</li>
+                    <li>Improves range of motion</li>
+                    <li>Reduces chronic tension</li>
+                    <li>Personalized to your needs</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+        <div class="section-number">02</div>
+        <h2 class="section-title">Flexible Session <span class="emphasis">Packages</span></h2>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <h4>60-Minute Session</h4>
+                <div class="price">$150–$200</div>
+                <p>Combined therapy session tailored to your condition and goals</p>
+            </div>
+            <div class="service-card">
+                <h4>90-Minute Session</h4>
+                <div class="price">$175–$250</div>
+                <p>Extended therapy for comprehensive pain relief and recovery</p>
+            </div>
+            <div class="service-card">
+                <h4>5-Session Package</h4>
+                <div class="price">$1,000</div>
+                <p>Committed treatment plan for lasting results (save $200+)</p>
+            </div>
+            <div class="service-card">
+                <h4>Travel Service</h4>
+                <div class="price">+$300</div>
+                <p>Therapy at your home or office in LA/West Hollywood</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conditions Section -->
+    <section class="section conditions-section" id="conditions">
+        <div class="section-number">03</div>
+        <h2 class="section-title">Conditions We <span class="emphasis">Treat</span></h2>
+
+        <div class="conditions-grid">
+            <div class="condition-tag">Chronic Pain</div>
+            <div class="condition-tag">Plantar Fasciitis</div>
+            <div class="condition-tag">Tennis Elbow</div>
+            <div class="condition-tag">Rotator Cuff Pain</div>
+            <div class="condition-tag">Frozen Shoulder</div>
+            <div class="condition-tag">Sciatica</div>
+            <div class="condition-tag">Lower Back Pain</div>
+            <div class="condition-tag">Knee Pain</div>
+            <div class="condition-tag">Arthritis</div>
+            <div class="condition-tag">TMJ Disorder</div>
+            <div class="condition-tag">Carpal Tunnel</div>
+            <div class="condition-tag">Muscle Soreness</div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section">
+        <div class="section-number">04</div>
+        <h2 class="section-title">About <span class="emphasis">Alejandro</span></h2>
+
+        <div class="about-section">
+            <div class="about-image">👨‍⚕️</div>
+            <div class="about-content">
+                <h3>10 Years of Expertise in Pain Relief</h3>
+                <p>Alejandro brings over a decade of hands-on experience in therapeutic pain management. His philosophy centers on <span class="emphasis">natural healing and personalized care</span>—treating each client as a unique individual with distinct needs.</p>
+                <p>Combining advanced Shockwave Therapy with traditional Neuromuscular Techniques, Alejandro has helped hundreds of clients return to the activities they love—pain-free.</p>
+
+                <div class="credentials">
+                    <h4>Credentials</h4>
+                    <p><strong>CAMTC License:</strong> #72701</p>
+                    <p><strong>Specialization:</strong> FDA-Approved Shockwave Therapy & Neuromuscular Therapy</p>
+                    <p><strong>Experience:</strong> 10+ years in therapeutic pain management</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Treatment Approach -->
+    <section class="section">
+        <div class="section-number">05</div>
+        <h2 class="section-title">Your Treatment <span class="emphasis">Journey</span></h2>
+
+        <div class="approach-steps">
+            <div class="step">
+                <div class="step-number">01</div>
+                <h4>Assessment</h4>
+                <p>Detailed evaluation of your condition, pain history, and lifestyle to understand your unique situation.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">02</div>
+                <h4>Treatment Plan</h4>
+                <p>Customized therapy combining Shockwave and Neuromuscular techniques for your specific needs.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">03</div>
+                <h4>Progress & Recovery</h4>
+                <p>Ongoing monitoring and adjustments to ensure lasting relief and return to normal activities.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section">
+        <div class="section-number">06</div>
+        <h2 class="section-title">What Clients <span class="emphasis">Say</span></h2>
+
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"After 6 months of persistent pain, Alejandro's treatment changed my life. I'm back to running!"</p>
+                <div class="author">— Sarah M.</div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"Professional, knowledgeable, and genuinely cares about your recovery. Highly recommended."</p>
+                <div class="author">— Michael T.</div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"The home visit service was incredibly convenient. Best therapy experience I've had."</p>
+                <div class="author">— Jessica R.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="contact">
+        <h2>Ready to Feel Better?</h2>
+        <p>Schedule your personalized pain relief session today. First consultation includes full assessment.</p>
+        <a href="tel:+1234567890" class="cta-button">Book Appointment ↗</a>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section">
+        <div class="section-number">07</div>
+        <h2 class="section-title">Frequently Asked <span class="emphasis">Questions</span></h2>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>How long does it take to see results?</span>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                Most clients notice improvement within 2-4 sessions, with significant relief typically occurring over 4-6 weeks of consistent treatment. Results vary based on condition severity and individual healing response.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>Is Shockwave Therapy painful?</span>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                Shockwave Therapy may cause mild discomfort during treatment, but it's not painful. Most clients describe it as a "tapping" sensation. The treatment is non-invasive and requires no downtime.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>Do I need a doctor's referral?</span>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                No referral is required to schedule an appointment. However, we recommend informing your primary care physician about your treatment for comprehensive health management.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>What should I expect after treatment?</span>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                Most clients experience immediate relief or mild soreness (like after a workout) that subsides within 24 hours. We provide post-treatment guidance to optimize your recovery.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>Do you offer travel services?</span>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                Yes! We provide in-home and in-office therapy services throughout Los Angeles and West Hollywood for an additional $300 service fee.
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Rapid Pain Relief. All rights reserved.</p>
+        <p>Los Angeles & West Hollywood | CAMTC License #72701</p>
+        <p><a href="mailto:contact@rapidpainrelief.net">contact@rapidpainrelief.net</a></p>
+    </footer>
+
+    <script>
+        // FAQ Toggle
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            item.addEventListener('click', () => {
+                item.classList.toggle('active');
+                const toggle = item.querySelector('.faq-toggle');
+                toggle.textContent = item.classList.contains('active') ? '−' : '+';
+            });
+        });
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
